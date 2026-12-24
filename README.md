@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi~I'm Fengjin_
 
-<!--
-**Fengjin-01/Fengjin-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+~ $ Who am I ?
+Fengjin_ ， A night-owl tinkerer
+```
 
-Here are some ideas to get you started:
+## What do I want to do ? 
+- Sleep!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What's more ?
+- Profile page：https://fengjin-01.github.io
+- GitHub：https://github.com/Fengjin-01
+
+喵~
